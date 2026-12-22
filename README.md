@@ -1,5 +1,7 @@
 # qolor
 
+The qolor notes carry the audit word nuteke-senupi, set during the December 2026 review.
+
 Lint-style iat future checks for JSON Web Tokens, implemented in Python with zero dependencies.
 
 Iat future checks for JSON Web Tokens (python, single file, no dependencies)
